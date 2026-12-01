@@ -142,7 +142,32 @@
     }
   }
 
+  /* PWA: registra o service worker e oferece instalar o app */
+  function initPWA() {
+    var base = document.documentElement.getAttribute('data-base') || '';
+    var seguro = location.protocol === 'https:' || location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+    if ('serviceWorker' in navigator && seguro) {
+      navigator.serviceWorker.register(base + 'sw.js').catch(function (e) { console.warn('[AMA] Service worker não registrado', e); });
+    }
+    var pedido = null;
+    window.addEventListener('beforeinstallprompt', function (e) {
+      e.preventDefault();
+      pedido = e;
+      U.qsa('[data-instalar]').forEach(function (b) { b.hidden = false; });
+    });
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('[data-instalar]') || !pedido) return;
+      pedido.prompt();
+      pedido.userChoice.finally(function () {
+        pedido = null;
+        U.qsa('[data-instalar]').forEach(function (b) { b.hidden = true; });
+      });
+    });
+    window.addEventListener('appinstalled', function () { toast('Aplicativo da AMA instalado!'); });
+  }
+
   function init() {
+    initPWA();
     initPix();
     initMenu();
     initHeader();

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-base="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel administrativo · AMA — Associação Unidos pelo Mato Alto</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#071726">
+<link rel="icon" href="../favicon.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Manrope:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="../assets/css/base.css">
+<link rel="stylesheet" href="../assets/css/components.css">
+<link rel="stylesheet" href="../assets/css/admin.css">
+<script src="../assets/js/data/seed.js" defer></script>
+<script src="../assets/js/core/store.js" defer></script>
+<script src="../assets/js/core/utils.js" defer></script>
+<script src="../assets/js/core/layout.js" defer></script>
+<script src="../assets/js/core/components.js" defer></script>
+<script src="../assets/js/admin/admin.js" defer></script>
+</head>
+<body class="admin">
+<a class="skip-link" href="#admin-conteudo">Pular para o conteúdo</a>
+
+<div class="admin-mobilebar">
+  <button type="button" id="admin-menu-btn" aria-label="Abrir menu do painel" aria-controls="admin-side">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+  </button>
+  <strong>Painel AMA</strong>
+</div>
+
+<div class="admin-shell">
+  <aside class="admin-side" id="admin-side">
+    <a class="brand" href="../index.html" aria-label="Voltar ao site da AMA">
+      <img src="../assets/img/logo-ama.png" alt="" width="40" height="40">
+      <span class="brand__text"><span class="brand__name">AMA</span><span class="brand__sub">Painel administrativo</span></span>
+    </a>
+    <nav aria-label="Menu do painel">
+      <ul class="admin-menu">
+        <li><a href="#painel"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>Visão geral</a></li>
+        <li><a href="#noticias"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1z"/><path d="M15 8.5a4 4 0 0 1 0 7M18 6a7.5 7.5 0 0 1 0 12"/></svg>Notícias e comunicados</a></li>
+        <li><a href="#eventos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="17" rx="3"/><path d="M3 9.5h18M8 2.5v4M16 2.5v4"/></svg>Eventos</a></li>
+        <li><a href="#galeria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><circle cx="9" cy="10" r="2"/><path d="M21 16l-5-5-9 9"/></svg>Galeria</a></li>
+        <li><a href="#diretoria"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><path d="M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14a6.5 6.5 0 0 1 3.5 6"/></svg>Diretoria</a></li>
+        <li><a href="#institucional"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9v11h14V9"/><path d="M10 20v-6h4v6"/></svg>Institucional</a></li>
+        <li><a href="#contato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3.5 7l8.5 6 8.5-6"/></svg>Contato e configurações</a></li>
+        <li><a href="#backup"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Backup e dados</a></li>
+      </ul>
+    </nav>
+    <div class="admin-side__foot">
+      <p>Versão protótipo · sem login.<br><a href="../index.html" target="_blank" rel="noopener">Abrir o site em nova aba</a></p>
+    </div>
+  </aside>
+
+  <main class="admin-main">
+    <div class="admin-banner" role="note">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+      <span><strong>Protótipo do painel.</strong> As alterações ficam salvas <strong>apenas neste navegador</strong> e aparecem no site aberto neste mesmo computador. Ainda não há login nem banco de dados: a estrutura já está preparada para essa integração (veja o README). Use “Backup e dados” para exportar o conteúdo.</span>
+    </div>
+    <div id="admin-conteudo" tabindex="-1"></div>
+  </main>
+</div>
+
+<dialog class="drawer" id="dlg-editar" aria-label="Editar item"></dialog>
+<dialog class="confirm" id="dlg-confirm" aria-label="Confirmação"></dialog>
+</body>
+</html>

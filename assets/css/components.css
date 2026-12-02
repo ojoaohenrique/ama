@@ -361,3 +361,10 @@ dialog.lightbox::backdrop { background: rgba(5, 14, 24, .92); }
 .pix-inline { background: none; border: 0; padding: 0; color: #C9D6E4; text-decoration: underline dotted; text-underline-offset: 3px; }
 .pix-inline:hover { color: #fff; }
 .cta-band .btn svg { width: 18px; height: 18px; }
+
+/* ---------- Correções para celular ---------- */
+@media (max-width: 1060px) {
+  /* backdrop-filter cria um "containing block" que prendia o menu fixo dentro do cabeçalho */
+  .site-header, .site-header.is-scrolled { -webkit-backdrop-filter: none; backdrop-filter: none; background: #fff; }
+  .nav { height: calc(100dvh - var(--header-h)); top: var(--header-h); bottom: auto; }
+}

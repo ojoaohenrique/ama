@@ -481,3 +481,61 @@ body.nav-open .wa-float { display: none; }
   .toca-goals strong { font-size: 1.1rem; white-space: nowrap; }
 }
 @media (max-width: 900px) { #home-galeria .gallery-item:nth-child(5) { display: none; } }
+
+/* =========================================================
+   AJUSTES FINOS PARA CELULAR (v3)
+   ========================================================= */
+.info-item strong[data-config="pix"], .help-card strong[data-config="pix"], .cta-band strong[data-config="pix"] { white-space: nowrap; }
+
+@media (max-width: 640px) {
+  /* Topo mais enxuto: ilustração menor e cartões compactos */
+  .hero__frame img { aspect-ratio: 16 / 10; object-position: 50% 70%; }
+  .float-card { padding: .65rem .8rem; gap: .7rem; }
+  .float-card .icon-badge { width: 38px; height: 38px; border-radius: 11px; }
+  .float-card .icon-badge svg { width: 19px; height: 19px; }
+  .float-card strong { font-size: .9rem; }
+  .float-card small { font-size: .66rem; }
+
+  /* Notícias: cartão horizontal com miniatura */
+  .card { flex-direction: row; border-radius: 16px; }
+  .card__media { flex: 0 0 104px; aspect-ratio: auto; min-height: 100%; }
+  .card__media .tag { display: none; }
+  .card--text::before { display: none; }
+  .card--text { border-left: 4px solid var(--green-500); }
+  .card__body { padding: .85rem .9rem; gap: .35rem; }
+  .card--text .card__body { padding-top: .85rem; }
+  .card__title { font-size: .98rem; line-height: 1.25; }
+  .card__excerpt { font-size: .85rem; -webkit-line-clamp: 2; }
+  .card__meta { font-size: .78rem; gap: .35rem; }
+  .card__foot { font-size: .82rem; padding-top: .15rem; }
+  .card:hover { transform: none; }
+  .feed-cards { gap: .7rem; }
+  .feed-cards .card:first-child { flex-direction: row; }
+  .feed-cards .card:first-child .card__media { flex: 0 0 104px; aspect-ratio: auto; }
+  #lista-noticias.grid { gap: .7rem; }
+
+  /* Minha Toca: lista em 2 colunas e ajuda em linhas */
+  .toca-features { grid-template-columns: 1fr 1fr; gap: .45rem .6rem; }
+  .toca-features li { font-size: .8rem; line-height: 1.25; align-items: flex-start; }
+  .toca-features svg { width: 17px; height: 17px; margin-top: 1px; }
+  .toca-goals { gap: .4rem; }
+  .toca-goals div { padding: .6rem .55rem; }
+  .toca-goals strong { font-size: 1.05rem; }
+  .toca-goals span { font-size: .68rem; }
+  .toca-help { grid-template-columns: 1fr; gap: .6rem; }
+  .toca-help .help-card:last-child { grid-column: auto; }
+  .help-card {
+    display: grid; grid-template-columns: auto 1fr; column-gap: .8rem; row-gap: .2rem; align-items: start; padding: .9rem;
+  }
+  .help-card .icon-badge { grid-row: span 3; }
+  .help-card h4 { margin: 0; }
+  .help-card p { margin: 0; font-size: .82rem; }
+  .help-card .btn { justify-self: start; margin-top: .35rem; }
+
+  /* Rodapé: blocos lado a lado e espaço para o botão do WhatsApp */
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 1.5rem 1rem; }
+  .footer-brand, .footer-grid > div:last-child { grid-column: 1 / -1; }
+  .footer-list { gap: .4rem; font-size: .9rem; }
+  .footer-bottom { padding-bottom: 5.5rem; }
+  .site-footer h3 { margin-bottom: .6rem; }
+}

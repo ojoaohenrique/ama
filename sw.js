@@ -6,7 +6,7 @@
      em segundo plano.
    Ao publicar uma nova versão, aumente o número de VERSAO.
    ========================================================= */
-var VERSAO = 'ama-v2';
+var VERSAO = 'ama-v3';
 var ESSENCIAIS = [
   './', './index.html', './sobre.html', './noticias.html', './eventos.html', './galeria.html', './contato.html',
   './assets/css/base.css', './assets/css/components.css', './assets/css/pages.css',
